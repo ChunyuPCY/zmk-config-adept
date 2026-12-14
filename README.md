@@ -75,6 +75,7 @@ Press specified keys simultaneously to trigger. Works across layers without swit
 | Close Tab | 1 + 2 | 0, 1 | Ctrl+W |
 | Switch App | 0 + 4 | 0, 1 | Alt+Tab |
 | Close App | 0 + 3 | 0, 1 | Alt+F4 |
+| Mission Control | 1 + 3 | 0, 1 | Ctrl+↑, macOS |
 | Clear BLE Pairing | 0 + 1 + 2 + 3 | 0 | All 4 upper keys |
 | Enter Bootloader | 0 + 3 + 4 + 5 | 0 | For firmware flashing |
 
@@ -216,6 +217,7 @@ link, so a desktop app can show them without adding a screen to the keyboard.
 | 关闭标签页 | 1 + 2 | 0, 1 | Ctrl+W |
 | 切换应用 | 0 + 4 | 0, 1 | Alt+Tab |
 | 关闭应用 | 0 + 3 | 0, 1 | Alt+F4 |
+| 调度中心 | 1 + 3 | 0, 1 | Ctrl+↑（macOS） |
 | 清除蓝牙配对 | 0 + 1 + 2 + 3 | 0 | 上排四键全按 |
 | 进入 Bootloader | 0 + 3 + 4 + 5 | 0 | 用于刷固件 |
 

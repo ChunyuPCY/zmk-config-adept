@@ -97,6 +97,13 @@
             bindings = <&bootloader>;
             layers = <0>;
         };
+
+        combo_mission_control {
+            timeout-ms = <90>;
+            key-positions = <1 3>;
+            bindings = <&kp LC(UP)>;
+            layers = <0 1>;
+        };
     };
 
     keymap {
