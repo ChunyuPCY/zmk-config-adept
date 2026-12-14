@@ -104,7 +104,7 @@
 
         mouse_layer {
             bindings = <
-&kp LC(PAGE_UP)  &mkp MB4  &mkp MB5  &lt 1 LC(PAGE_DOWN)  &mkp MB1  &mkp MB2
+&kp LA(LG(LEFT))  &mkp MB4  &mkp MB5  &lt 1 LA(LG(RIGHT))  &mkp MB1  &mkp MB2
             >;
         };
 

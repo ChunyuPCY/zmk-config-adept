@@ -29,14 +29,14 @@ Trackball controls cursor with acceleration curve (1.0x ~ 3.0x).
 
 | Key | Function | Note |
 |-----|----------|------|
-| 0 | Ctrl+PageUp | Keyboard shortcut |
+| 0 | ⌥⌘← | Previous Dia profile |
 | 1 | Mouse Back (MB4) | Mouse button 4 |
 | 2 | Mouse Forward (MB5) | Mouse button 5 |
-| 3 | **Tap**: Ctrl+PageDown / **Hold**: Temp scroll layer | Layer-Tap behavior |
+| 3 | **Tap**: ⌥⌘→ / **Hold**: Temp scroll layer | Layer-Tap behavior |
 | 4 | Left Click (MB1) | — |
 | 5 | Right Click (MB2) | — |
 
-> Key 3 is a Layer-Tap: tap sends Ctrl+PageDown, hold temporarily activates scroll layer (returns on release).
+> Key 3 is a Layer-Tap: tap sends ⌥⌘→ (next Dia profile), hold temporarily activates scroll layer (returns on release).
 
 ### Layer 1: Scroll Layer
 
@@ -114,7 +114,7 @@ In `boards/shields/adept/adept_board.overlay`, find the `&pointer_accel` section
 
 ### Quick Reference
 
-- **Browser tabs**: Key 0 (prev) / Tap key 3 (next)
+- **Dia profiles**: Key 0 (previous) / Tap key 3 (next)
 - **Browser nav**: Key 1 (back) / Key 2 (forward)
 - **Scroll**: Hold key 3 + move trackball, or combo 2+3 to lock scroll mode
 - **Middle click**: Press left + right (4+5) together
@@ -135,7 +135,7 @@ link, so a desktop app can show them without adding a screen to the keyboard.
   (macOS / Windows). Hosts paired before the upgrade must re-pair once, because the GATT database
   now carries the KeyBeacon service.
 - The macOS app's **keymap viewer** labels this config's bindings by name — the media keys
-  (⏯ / VOL±), the `Ctrl+PageUp/Down` shortcuts and the mouse buttons (MKP1–MKP5) — using the HID
+  (⏯ / VOL±), the `⌥⌘←/→` Dia shortcuts and the mouse buttons (MKP1–MKP5) — using the HID
   usage page that `zmk-keybeacon` v1.4.4 reports, instead of raw hex.
 
 ### How to Modify, Build and Flash
@@ -170,14 +170,14 @@ link, so a desktop app can show them without adding a screen to the keyboard.
 
 | 键位 | 功能 | 说明 |
 |------|------|------|
-| 0 | Ctrl+PageUp | 键盘快捷键 |
+| 0 | ⌥⌘← | 上一个 Dia Profile |
 | 1 | 鼠标后退 (MB4) | 鼠标第 4 键 |
 | 2 | 鼠标前进 (MB5) | 鼠标第 5 键 |
-| 3 | **点按**: Ctrl+PageDown / **长按**: 临时切换到滚动层 | Layer-Tap 行为 |
+| 3 | **点按**: ⌥⌘→ / **长按**: 临时切换到滚动层 | Layer-Tap 行为 |
 | 4 | 左键 (MB1) | — |
 | 5 | 右键 (MB2) | — |
 
-> 键 3 是 Layer-Tap 行为：轻点发送 Ctrl+PageDown，按住不放则临时进入滚动层（松手自动回来）。
+> 键 3 是 Layer-Tap 行为：轻点发送 ⌥⌘→（下一个 Dia Profile），按住不放则临时进入滚动层（松手自动回来）。
 
 ### Layer 1：滚动层
 
@@ -257,7 +257,7 @@ link, so a desktop app can show them without adding a screen to the keyboard.
 
 ### 日常使用速查
 
-- **浏览器标签页切换**：键 0（上一页）/ 点按键 3（下一页）
+- **Dia Profile 切换**：键 0（上一个）/ 点按键 3（下一个）
 - **浏览器前进后退**：键 1（后退）/ 键 2（前进）
 - **滚动网页**：长按键 3 + 滚轨迹球，或按组合键 2+3 锁定滚动模式
 - **中键点击**：同时按左右键（4+5）
@@ -275,8 +275,8 @@ link, so a desktop app can show them without adding a screen to the keyboard.
 - Adept 是一体式键盘，天然就是 host-link 角色，无需分体角色配置。
 - app 见 [KeyBeacon releases](https://github.com/ykiewang/keybeacon/releases)（macOS / Windows）。
   刷入新固件后，之前配对过的主机需要重新配对一次，因为 GATT 数据库新增了 KeyBeacon 服务。
-- macOS app 的 **keymap viewer** 会按名称显示本配置的绑定——媒体键（⏯ / VOL±）、`Ctrl+PageUp/Down`
-  快捷键、鼠标键（MKP1–MKP5）——依据 `zmk-keybeacon` v1.4.4 上报的 HID usage page，而不是裸十六进制。
+- macOS app 的 **keymap viewer** 会按名称显示本配置的绑定——媒体键（⏯ / VOL±）、`⌥⌘←/→`
+  Dia 快捷键、鼠标键（MKP1–MKP5）——依据 `zmk-keybeacon` v1.4.4 上报的 HID usage page，而不是裸十六进制。
 
 ### 如何修改代码、构建并刷入固件
 
